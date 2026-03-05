@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+
+
+header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url(eduford_img/background.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    justify-content: Space-between;
+    align-items: center;
+    padding: 20px 20px;
+}
+
+nav img {
+    width: 150px;
+}
+
+.nav-links {
+    flex: 1;
+   
+}
+
+.nav-links ul {
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.nav-links ul a {
+        text-decoration: none;
+        color: white;
+        position: relative;
+        display: inline-block;
+        padding: 6px 8px;
+        transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-links ul a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #fff;
+    transition: width 0.28s ease;
+}
+.nav-links ul a:hover::after {
+    width: 100%;
+}
+
+.nav-links ul a:hover {
+    color: #ffd54a;
+    transform: translateY(-3px);
+}
+
+.text_section { 
+    width:90%;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.text_section h1 {
+    color: white;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.text_section p {
+    color: white;
+    font-size: 20px;
+    line-height: 29.2px;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.text_section button {
+    padding: 10px 20px;
+    font-size: 18px;
+    color: white;
+    background-color: #ff5722;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.text_section button:hover {
+    background-color: #72ca14;
+    transform: translateY(-3px);
+}
