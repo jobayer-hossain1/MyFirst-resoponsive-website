@@ -8,13 +8,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <nav>
             <a href="index.html"><img src="./eduford_img/logo.png" alt=""></a>
-            <div class="nav-links">
+            <div class="nav-links" id="navbar-links">
+                
+               
+                 <i class="fa-regular fa-circle-xmark" onclick="hidemanu()"></i>
                 <ul>
                     <li><a href="">Home</a></li>
                     <li><a href="">About</a></li>
@@ -22,15 +29,168 @@
                     <li><a href="">Blog</a></li>
                     <li><a href="">Contact</a></li>
                     
+                    
                 </ul>
             </div>
+             <i class="fa-solid fa-bars"  onclick="showmanu()"></i>
         </nav>
 
         <div class="text_section">
             <h1>Worlds Best University</h1>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, libero id accusamus nemo qui totam aliquam eum. Sunt eos culpa, dicta vero officia nobis reiciendis illum obcaecati, excepturi ipsum soluta.</p>
-            <button>View More</button>
+            <button class="hero-btn">View More</button>
         </div>
     </header>
+
+    <!-- Course Section start
+     ========================= -->
+     <section>
+        <div class="course">
+            <h1>Courses We Offer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+             <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio assumenda maiores iusto vitae voluptatum. Animi voluptate unde ab consequatur deleniti, possimus sunt, officia omnis impedit voluptatem totam voluptatum dolor? Impedit.</p>
+            </div>
+
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio assumenda maiores iusto vitae voluptatum. Animi voluptate unde ab consequatur deleniti, possimus sunt, officia omnis impedit voluptatem totam voluptatum dolor? Impedit.</p>
+            </div>
+
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio assumenda maiores iusto vitae voluptatum. Animi voluptate unde ab consequatur deleniti, possimus sunt, officia omnis impedit voluptatem totam voluptatum dolor? Impedit.</p>
+            </div>
+
+
+        </div>
+
+       
+        </div>
+     </section>
+     <!-- Course Section End -->
+
+     <!-- campus start 
+      ============== -->
+      <section>
+        <div class="campus">
+            <h2>Our Global Campus</h2>
+             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+             <div class="row">
+                <div class="campus-col">
+                    <img src="./eduford_img/london.png" alt="">
+                    <div class="layer">
+                        <h3>London</h3>
+                    </div>
+                </div>
+
+                 <div class="campus-col">
+                    <img src="./eduford_img/newyork.png" alt="">
+                    <div class="layer">
+                        <h3>New York</h3>
+                    </div>
+                </div>
+
+                 <div class="campus-col">
+                    <img src="./eduford_img/washington.png" alt="">
+                    <div class="layer">
+                        <h3>Wasington</h3>
+                    </div>
+                </div>
+
+
+             </div>
+        </div>
+      </section>
+      <!-- campus End -->
+
+      <!-- Facilities
+       =================== -->
+    <section class="Facilities">
+        <h2>Our Facilities</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="row">
+        <div class="facilities-col">
+            <img src="./eduford_img/library.png" alt="">
+            <h3>World Class library</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+
+        <div class="facilities-col">
+            <img src="./eduford_img/basketball.png" alt="">
+            <h3>Largest Play Ground</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+
+        <div class="facilities-col">
+            <img src="./eduford_img/cafeteria.png" alt="">
+            <h3>Tasty and Healthy Food</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+
+
+    </div>
+    </section>
+       <!-- Facilities End -->
+
+<!-- testimonial
+ =================== -->
+ <section class="testimonial">
+    <h3>What Our Student Says</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            <div class="row">
+                <div class="testimonial-col">
+                    <img src="./eduford_img/user1.jpg" alt="">
+                    <div>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi, corrupti dolorum blanditiis qui possimus nihil veniam ipsa repudiandae error, obcaecati repellat minima odit placeat tempore culpa. Sint, quaerat expedita. Fugiat?</p>
+                        <h3>Christine Berkley</h3>
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+
+                 <div class="testimonial-col">
+                    <img src="./eduford_img/user2.jpg" alt="">
+                    <div>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi, corrupti dolorum blanditiis qui possimus nihil veniam ipsa repudiandae error, obcaecati repellat minima odit placeat tempore culpa. Sint, quaerat expedita. Fugiat?</p>
+                        <h3>David Kulla</h3>
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+
+
+            </div>
+ </section>
+
+ <!-- testimonial -->
+
+
+ <!-- Call for Action 
+  ==================-->
+ <section class="cta">
+<h2>Enroll For Our Various Online Courses <span>Anywhere From The World</span></h2>
+<a href="" class="hero-btn">CONTACT US</a>
+ </section>
+  <!-- call for action -->
+    <script>
+        let navLinks = document.getElementById("navbar-links");
+        function showmanu() {
+            navLinks.style.right = "0";
+        }
+        function hidemanu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
 </body>
 </html>
